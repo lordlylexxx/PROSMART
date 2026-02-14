@@ -49,15 +49,30 @@ git push -u origin main
 
 ## Step 3: Deploy Frontend to Netlify
 
-1. Go to [Netlify.com](https://netlify.com) and sign up
-2. Click "Add new site" → "Import an existing project"
-3. Connect your GitHub and select the PROSMART repository
+1. Go to [Netlify.com](https://netlify.com) and sign up (use GitHub)
+2. Click **"Add new site"** → **"Import an existing project"**
+3. Connect your GitHub and select the **PROSMART** repository
 4. Configure:
-   - **Build command:** npm run build
-   - **Publish directory:** build
-5. Click "Deploy"
+   - **Build command:** `npm run build`
+   - **Publish directory:** `build`
+   - **Branch:** `main`
+5. Click **"Deploy Site"**
 
 Once deployed, you'll get a Netlify URL (e.g., `https://prosmart.netlify.app`)
+
+---
+
+## Step 4: Connect Backend to Frontend (Important!)
+
+After deploying, you need to update the backend to allow connections from your Netlify site:
+
+1. Go to your **Render dashboard** → Click on your **prosmart-api** service
+2. Click **"Environment"** tab
+3. Add a new environment variable:
+   - **Key:** `ALLOWED_ORIGINS`
+   - **Value:** Your Netlify URL (e.g., `https://prosmart.netlify.app`)
+4. Click **"Save Changes"**
+5. Wait 1 minute for the backend to restart
 
 ---
 
