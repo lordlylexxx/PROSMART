@@ -28,14 +28,17 @@ git push -u origin main
 ## Step 2: Deploy Backend to Render
 
 1. Go to [Render.com](https://render.com) and sign up (use GitHub to sign up)
-2. After signing in, click **"New +"** → **"Web Service"** (NOT "Blueprint" or "Static Site")
+2. After signing in, click **"New +"** → **"Web Service"**
 3. Connect your GitHub and select the **PROSMART** repository
 4. Configure the following settings:
    - **Name:** `prosmart-api`
-   - **Environment:** `Node`
+   - **Environment:** `Node` (should auto-detect)
+   - **Branch:** `main`
+   - **Region:** `Singapore` (or closest to you)
+   - **Root Directory:** Leave empty
    - **Build Command:** `npm install`
    - **Start Command:** `node server/server.js`
-   - **Free Tier:** Select "Free" for the instance type
+   - **Instance Type:** Select **Free** (scroll down to find free tier)
 5. Click **"Create Web Service"**
 6. Wait 2-3 minutes for deployment to complete
 7. Once deployed, copy your backend URL (e.g., `https://prosmart-api.onrender.com`)
