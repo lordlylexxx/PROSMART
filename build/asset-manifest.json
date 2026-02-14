@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/PROSMART/static/css/main.885c9f94.css",
+    "main.js": "/PROSMART/static/js/main.1464ffdc.js",
+    "index.html": "/PROSMART/index.html",
+    "main.885c9f94.css.map": "/PROSMART/static/css/main.885c9f94.css.map",
+    "main.1464ffdc.js.map": "/PROSMART/static/js/main.1464ffdc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.885c9f94.css",
+    "static/js/main.1464ffdc.js"
+  ]
+}

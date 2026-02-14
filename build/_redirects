@@ -1,0 +1,6 @@
+# GitHub Pages SPA redirect - all routes go to index.html for React Router
+/*    /index.html   200
+
+# API proxy to Render backend (optional - for production)
+# The frontend points to https://prosmart-api.onrender.com/api directly
+

@@ -8,9 +8,9 @@ yarn.lock
 .env.local
 .env.*.local
 
-# Build outputs
-build/
-dist/
+# Build outputs - COMMENTED OUT FOR GITHUB PAGES
+# build/
+# dist/
 .next/
 out/
 

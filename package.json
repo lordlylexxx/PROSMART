@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "PROSMART - Real Estate Management System",
   "main": "src/index.js",
+  "homepage": "https://lordlylexxx.github.io/PROSMART/",
   "proxy": "http://localhost:5001",
   "scripts": {
     "start": "react-scripts start",
