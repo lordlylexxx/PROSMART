@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+# Redirect all SPA routes to index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# API proxy to Render backend (optional - can also use direct URL in frontend)
+# Uncomment if you want to proxy API through Netlify
+# [[redirects]]
+#   from = "/api/*"
+#   to = "https://prosmart-api.onrender.com/api/:splat"
+#   status = 200
+#   force = true
+

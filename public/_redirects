@@ -1,3 +1,8 @@
+# Netlify SPA redirects - all routes go to index.html
 /*    /index.html   200
-/api/:splat  https://prosmart-api.onrender.com/:splat  200
+
+# API proxy to Render backend
+# Forward /api/* requests to your Render backend
+# Note: This requires setting up the proxy in netlify.toml or _redirects
+# The frontend already points to https://prosmart-api.onrender.com/api directly
 
