@@ -2,8 +2,8 @@ import React, { createContext, useContext, useState, useEffect } from 'react';
 
 const DataContext = createContext(null);
 
-// API Base URL
-const API_URL = '/api';
+// API Base URL - Point to Render backend
+const API_URL = 'https://prosmart-api.onrender.com/api';
 
 // Initial mock data - used as fallback when API is not available
 const initialUnits = [

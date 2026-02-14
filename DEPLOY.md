@@ -43,6 +43,8 @@ git push -u origin main
 6. Wait 2-3 minutes for deployment to complete
 7. Once deployed, copy your backend URL (e.g., `https://prosmart-api.onrender.com`)
 
+**Your backend is now live at:** `https://prosmart-api.onrender.com/`
+
 ---
 
 ## Step 3: Deploy Frontend to Netlify
