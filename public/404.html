@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#D4AF37" />
+    <meta name="description" content="PROSMART ESTATE - Premium Real Estate Management System" />
+    <title>PROSMART ESTATE | Premium Real Estate</title>
+    <script>
+      // GitHub Pages SPA fallback - redirect to index.html for React Router
+      sessionStorage.redirect = location.href;
+    </script>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script>
+      // Restore the redirect from session storage
+      var redirect = sessionStorage.redirect;
+      delete sessionStorage.redirect;
+      // If the redirect URL is different from current, replace history
+      if (redirect && redirect !== location.href) {
+        history.replaceState(null, null, redirect);
+      }
+    </script>
+  </body>
+</html>
+
